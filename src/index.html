@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Refdesk</title>
+<style>/*CSS*/</style></head><body>
+<header><strong class="brand">Refdesk</strong>
+<nav role="tablist"><button role="tab" data-tab="library">Library</button><button role="tab" data-tab="styles">Styles</button><button role="tab" data-tab="paper">Format a paper</button></nav>
+<div class="cur">Style <button id="curStyle" class="link"></button></div></header>
+<main>
+<section id="library" role="tabpanel">
+  <div id="wordbar" hidden></div>
+  <div class="bar"><form id="addForm"><input id="addBox" autocomplete="off" aria-label="Add a reference" placeholder="Paste a DOI, PubMed ID, ISBN or link, or type a title"><button class="primary">Add</button></form>
+    <button id="importBtn">Import file</button><button id="manualBtn">Enter by hand</button><button id="backupBtn">Back up</button><input type="file" id="importFile" hidden multiple accept=".xml,.ris,.json,.txt"></div>
+  <div id="hits"></div>
+  <div class="split"><div class="listcol"><div class="listhead"><input id="search" type="search" placeholder="Search your library" aria-label="Search your library"><select id="sort" aria-label="Sort by"><option value="added">Newest added</option><option value="author">Author</option><option value="year">Year</option><option value="num">Number</option></select></div><div id="selbar" hidden></div><div id="list"></div></div><div id="detail"></div></div>
+</section>
+<section id="styles" role="tabpanel" hidden></section>
+<section id="paper" role="tabpanel" hidden></section>
+</main>
+<dialog id="ask"><p></p><div class="actions"><button class="primary" value="yes"></button><button value="no">Cancel</button></div></dialog>
+<div id="toast" role="status" aria-live="polite"></div>
+<script>/*DATA*/</script><script>/*JSZIP*/</script><script>/*CITEPROC*/</script><script>/*CORE*/</script><script>/*STYLES*/</script><script>/*DOCX*/</script><script>/*APP*/</script><script>/*WORD*/</script><script>/*START*/</script>
+</body></html>
